@@ -3,3 +3,4 @@
   - [login](https://github.com/Dqu1J/simplerauth/wiki/login)
   - [register](https://github.com/Dqu1J/simplerauth/wiki/register)
   - [changepassword](https://github.com/Dqu1J/simplerauth/wiki/changepassword)
+- [Configuration](https://github.com/Dqu1J/simplerauth/wiki/Configuration)

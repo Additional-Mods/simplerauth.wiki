@@ -6,7 +6,7 @@ Below, you will see the descriptions of all the options in that config file.
 
 ***
 ### version
-Do not touch that, as if you do, that will break your configuration!
+Do not touch that, if you do, that will break your configuration!
 ***
 ### sessions-enabled
 Default value: true  

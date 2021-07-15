@@ -8,6 +8,11 @@ Below, you will see the descriptions of all the options in that config file.
 ### version
 Do not touch that, if you do, that will break your configuration!
 ***
+### language
+Default value: en   
+Change mod language to one of the supported languages   
+Supported languages: en, ru   
+***
 ### sessions-enabled
 Default value: true  
 Specifies if session feature is enabled.
@@ -15,6 +20,12 @@ Specifies if session feature is enabled.
 ### sessions-valid-hours
 Default value: 6  
 Specifies the duration in hours of how long sessions are valid.  
+***
+### username-regex  
+Default value: `^[A-z0-9_]{3,16}$`  
+Sets the valid username regex.  
+Only users with usernames which match that regex will be able to join.  
+Set to `^.+$` to disable.  
 ***
 ### skip-online-auth
 Default value: true  
@@ -32,4 +43,17 @@ If set to `global`, every player will have to enter the global password, that is
 Default value: 123456  
 Specifies the global password for all the players.  
 That option is only active when `password-type` is set to `global`.  
+***
+### forced-online-auth  
+Default value: false  
+When enabled, all the users with the username of a valid Minecraft account will use online authentication.
+***
+### optional-online-auth
+Default value: true  
+Enables the `onlineauth` command  
+***
+### forced-offline-users
+Default value: `[]`  
+Sets the users who are forced to use default authentication, even if online authentication is enabled for them.  
+Example: `["user1", "user2"]`  
 ***

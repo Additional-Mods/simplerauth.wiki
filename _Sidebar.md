@@ -3,5 +3,6 @@
   - [login](https://github.com/Dqu1J/simplerauth/wiki/login)
   - [register](https://github.com/Dqu1J/simplerauth/wiki/register)
   - [changepassword](https://github.com/Dqu1J/simplerauth/wiki/changepassword)
+  - [onlineauth](https://github.com/Dqu1J/simplerauth/wiki/onlineauth)
 - [Configuration](https://github.com/Dqu1J/simplerauth/wiki/Configuration)
 - [Sessions](https://github.com/Dqu1J/simplerauth/wiki/Sessions)

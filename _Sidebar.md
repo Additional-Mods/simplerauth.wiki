@@ -6,3 +6,4 @@
   - [onlineauth](https://github.com/Dqu1J/simplerauth/wiki/onlineauth)
 - [Configuration](https://github.com/Dqu1J/simplerauth/wiki/Configuration)
 - [Sessions](https://github.com/Dqu1J/simplerauth/wiki/Sessions)
+- [FAQ](https://github.com/Dqu1J/simplerauth/wiki/FAQ)

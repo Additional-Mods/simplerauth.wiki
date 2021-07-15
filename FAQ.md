@@ -1,0 +1,2 @@
+### Q: I enabled online auth, but can't login because I'm using an offline account!
+A: To disable online auth, you will need to contact your server admin. Ask them to go to SimplerAuth database file, which is located in the config folder, and set `online-auth` property for your username to `false`.

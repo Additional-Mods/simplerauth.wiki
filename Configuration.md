@@ -11,7 +11,7 @@ Do not touch that, if you do, that will break your configuration!
 ### language
 Default value: en   
 Change mod language to one of the supported languages   
-Supported languages: en, ru   
+Supported languages: en, ru, es   
 ***
 ### sessions-enabled
 Default value: true  

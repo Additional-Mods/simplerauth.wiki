@@ -57,3 +57,19 @@ Default value: `[]`
 Sets the users who are forced to use default authentication, even if online authentication is enabled for them.  
 Example: `["user1", "user2"]`  
 ***
+### require-auth-permission-level
+Default value: 0  
+Sets the minimum permission level required for requiring authentication.  
+Can be used to enable authentication only for administrators.  
+What are permission levels? [See this page on Minecraft Wiki.](https://minecraft.fandom.com/wiki/Permission_level)  
+***
+### prevent-logging-another-location
+Default value: true  
+Prevents a player joining the server, if that player is already present on the server.  
+Prevents `Logged in from another location` 
+***
+### password-regex
+Default value: `^.{6,}$`  
+Sets the valid password regex when registering.  
+Only affects local authentication type.  
+Set to `^.+$` to disable.  

@@ -11,7 +11,17 @@ Do not touch that, if you do, that will break your configuration!
 ### language
 Default value: en   
 Change mod language to one of the supported languages   
-Supported languages: en, ru, es   
+Supported languages:
+| Code | Language | Name |
+| - | - | - |
+| en_us | English (US) | American English |
+| ru_ru | Русский | Russian |
+| es_es | Español (España) | Spanish |
+| de_de | Deutsch | German |
+| cs_cz | Čeština (Česká Republika) | Czech |
+| uk_ua | Українська | Ukrainian |
+
+Don't see your language here? Help us add it by creating a pull request!  
 ***
 ### sessions-enabled
 Default value: true  
@@ -73,3 +83,8 @@ Default value: `^.{6,}$`
 Sets the valid password regex when registering.  
 Only affects local authentication type.  
 Set to `^.+$` to disable.  
+***
+### hide-position  
+Default value: false  
+When enabled, players position will be hidden before auth.  
+***

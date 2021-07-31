@@ -9,7 +9,7 @@ Below, you will see the descriptions of all the options in that config file.
 Do not touch that, if you do, that will break your configuration!
 ***
 ### language
-Default value: en   
+Default value: en_us  
 Change mod language to one of the supported languages   
 Supported languages:
 | Code | Language | Name |

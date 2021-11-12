@@ -88,3 +88,9 @@ Set to `^.+$` to disable.
 Default value: false  
 When enabled, players position will be hidden before auth.  
 ***
+### optional-2fa
+Enables optional 2FA
+***
+### portal-teleport
+When enabled, if the player logged in in the portal blocks, SimplerAuth will try to teleport the player away to the nearest safe location. Ignored when `position-hiding` is enabled.
+***
